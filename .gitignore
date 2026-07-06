@@ -1,4 +1,4 @@
 docs/
 __pycache__
 .mypy_cache
-src/ex0/main.py
+main.py
